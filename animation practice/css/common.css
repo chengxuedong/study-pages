@@ -129,8 +129,10 @@ header button {
     border-radius: 10px;
     overflow: hidden;
     margin: 0 auto 15px;
+    /* 添加过渡效果 */
     perspective: 1000px;
     /* 为翻转效果添加透视 */
+    transition: transform 1s;
 }
 
 .ramdon-recom img {

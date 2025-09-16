@@ -51,7 +51,7 @@
         width: 600px;
     }
 
-  
+
 }
 
 @media (max-width:1400px) {
@@ -83,31 +83,21 @@
 
 }
 
-
-
-.center-item .left-li {
-    transition: transform 1s ease;
-    transform: scale(.95);
-}
-
-.center-item .left-li.show {
-
-    transform: scale(1.1);
-    /* 放大到原始大小 */
-}
-
-
-.box:nth-child(even) {
-    transform: translateX(-400%);
+.left-li:nth-child(even) {
+    transform: translateX(-200%);
     opacity: 0;
 }
 
-.box:nth-child(odd) {
-    transform: translateX(400%);
+.left-li:nth-child(odd) {
+    transform: translateX(200%);
     opacity: 0;
 }
 
-.box.show {
+.left-li {
+    transition: transform 1.5s ease, opacity 1s linear;
+}
+
+.left-li.show {
     transform: translateX(0);
     opacity: 1;
 }
