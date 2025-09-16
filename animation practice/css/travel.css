@@ -1,0 +1,170 @@
+.banner-bottom {
+    position: relative;
+    /* height: 1300px; */
+}
+
+.banner-bottom img {
+    width: 250px;
+    height: 260px;
+    transition: transform 1s ease;
+    /* 添加过渡效果 */
+}
+
+.banner-bottom img:hover {
+    transform: scale(1.2);
+}
+
+.banner-bottom li {
+    border: 1px solid #eee;
+    transition: transform 1s ease;
+    /* 添加过渡效果 */
+    overflow: hidden;
+    margin-right: 15px;
+    width: 250px;
+    height: 260px;
+}
+
+.center-item h3 {
+    margin-bottom: 25px;
+}
+
+/* @keyframes slideInLeft {
+    from {
+        transform: translateX(-150%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(-50%);
+        opacity: 1;
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        transform: translateX(150%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(-50%);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOutLeft {
+    from {
+        transform: translateX(-50%);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(-150%);
+        opacity: 0;
+    }
+}
+
+@keyframes slideOutRight {
+    from {
+        transform: translateX(-50%);
+        opacity: 1;
+    }
+
+    to {
+        transform: translateX(150%);
+        opacity: 0;
+    }
+}
+.banner-bottom li {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.banner-bottom li:nth-child(1) {
+    top: 130px;
+}
+
+.banner-bottom li:nth-child(2) {
+    top: 410px;
+}
+
+.banner-bottom li:nth-child(3) {
+    top: 690px;
+}
+
+.banner-bottom li:nth-child(4) {
+    top: 970px;
+} */
+
+.banner-bottom .title {
+    margin: 0 auto;
+    opacity: 0;
+    transition: transform 1s ease, opacity 1s ease;
+    /* 添加过渡效果 */
+    transform: translateY(70px);
+}
+
+/* 
+.banner-bottom li:nth-child(odd) {
+    transform: translateX(-100%);
+ 
+}
+
+.banner-bottom li:nth-child(even) {
+    transform: translateX(0%);
+}
+
+.banner-bottom li:nth-child(odd).show {
+    animation: slideInLeft 1s forwards;
+    animation-delay: 1s;
+}
+
+.banner-bottom li:nth-child(even).show {
+    animation: slideInRight 1s forwards;
+    animation-delay: 1s;
+}
+
+.banner-bottom li:nth-child(odd).hide {
+    animation: slideOutLeft 1s forwards;
+}
+
+.banner-bottom li:nth-child(even).hide {
+    animation: slideOutRight 1s forwards;
+} */
+
+@media (max-width:1710px) {
+    .banner-bottom {
+        height: 320px;
+        margin-bottom: 100px;
+    }
+
+    .banner-bottom ul {
+        align-items: start;
+    }
+
+    .banner-bottom li:nth-child(1) {
+        transform: translateY(40px);
+    }
+
+    .banner-bottom li:nth-child(2) {
+        transform: translateY(140px);
+    }
+
+    .banner-bottom li:nth-child(3) {
+        transform: translateY(240px);
+    }
+
+    .banner-bottom li:nth-child(4) {
+        transform: translateY(340px);
+        margin-right: 0px;
+    }
+}
+
+@media (max-width:1000px) {
+    .banner-bottom {
+        display: none;
+    }
+
+
+
+}

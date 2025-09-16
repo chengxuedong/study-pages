@@ -1,0 +1,113 @@
+.banner-bottom .font-intro {
+    animation: fadeInUp 1s ease forwards;
+    /* 延迟1秒开始动画 */
+    animation-delay: 0s;
+}
+
+/* 为.banner-bottom中的每个.font-intro添加不同的延迟，以实现依次动画效果 */
+.banner-bottom li:nth-child(1) .font-intro {
+    animation-delay: .5s;
+    /* 第一个元素延迟.5秒 */
+}
+
+.banner-bottom li:nth-child(2) .font-intro {
+    animation-delay: 1s;
+    /* 第二个元素延迟1秒 */
+}
+
+.banner-bottom img {
+    width: 250px;
+    height: 100%;
+}
+
+.banner-bottom li {
+    height: 260px;
+    border: 1.5px solid #f4f1f1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.banner-bottom p {
+    font-size: 14px;
+    line-height: 30px;
+}
+
+.banner-bottom .font-intro {
+    opacity: 0;
+}
+
+.banner-bottom li {
+    display: block;
+    margin: 0px auto 20px !important;
+}
+
+.left-item li {
+    margin: 0 auto 30px !important;
+}
+
+@media (max-width:1710px) {
+
+    .banner-bottom li {
+        width: 600px;
+    }
+
+  
+}
+
+@media (max-width:1400px) {
+
+    .banner-bottom li {
+        width: 550px;
+    }
+
+    .banner-bottom .fir {
+        margin-right: 30px;
+    }
+
+
+}
+
+@media (max-width:680px) {
+
+    .center-item .text .title {
+        margin-top: 120px !important;
+    }
+
+}
+
+@media (max-width:997px) {
+
+    .banner-bottom li {
+        width: 100%;
+    }
+
+}
+
+
+
+.center-item .left-li {
+    transition: transform 1s ease;
+    transform: scale(.95);
+}
+
+.center-item .left-li.show {
+
+    transform: scale(1.1);
+    /* 放大到原始大小 */
+}
+
+
+.box:nth-child(even) {
+    transform: translateX(-400%);
+    opacity: 0;
+}
+
+.box:nth-child(odd) {
+    transform: translateX(400%);
+    opacity: 0;
+}
+
+.box.show {
+    transform: translateX(0);
+    opacity: 1;
+}

@@ -1,0 +1,522 @@
+@font-face {
+    font-family: "iconfont";
+    /* Project id 4644111 */
+    src: url('//at.alicdn.com/t/c/font_4644111_6nbt9xbwfzc.woff2?t=1741433708318') format('woff2'),
+        url('//at.alicdn.com/t/c/font_4644111_6nbt9xbwfzc.woff?t=1741433708318') format('woff'),
+        url('//at.alicdn.com/t/c/font_4644111_6nbt9xbwfzc.ttf?t=1741433708318') format('truetype');
+}
+
+.iconfont {
+    font-family: "iconfont" !important;
+    font-size: 16px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-icon_yincang:before {
+    content: "\e60f";
+}
+
+.icon-yanjing:before {
+    content: "\e8c7";
+}
+
+html,
+body {
+    height: 100%;
+}
+
+input[type="password"]::-ms-reveal {
+    display: none;
+}
+
+input[type="password"]::-ms-clear {
+    display: none;
+}
+
+input[type="password"]::-o-clear {
+    display: none;
+}
+
+.top-item {
+    height: 120px;
+}
+
+.left-item {
+    background: url("../img/login/banner.jpg") no-repeat center;
+    background-size: cover;
+    /*size必须放在background后面*/
+}
+
+.right-item .left-logo {
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 155px;
+    height: 40px;
+    background: url(../img/logo-mi2.png) no-repeat;
+    background-size: 40px;
+}
+
+.left-logo p {
+    margin-left: 50px;
+    font-size: 26px;
+    line-height: 40px;
+    color: var(--text-secondary-color);
+}
+
+.right-nav {
+    right: 50px;
+}
+
+.right-nav ul {
+    margin: 0;
+}
+
+.nav-item a {
+    padding: 0 12px;
+}
+
+.right-nav a {
+    color: #838383;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.navbar-nav>li {
+    padding-bottom: 10px;
+}
+
+.right-nav .nav-link:hover {
+    color: #ff6700 !important;
+}
+
+.dropdown .dropdown-toggle::after {
+    position: absolute;
+    top: 8px;
+    right: -12px;
+    font-size: 16px;
+}
+
+.dropdown:hover .dropdown-toggle::after {
+
+    transform: rotate(180deg);
+    transition: transform .3s;
+}
+
+.dropdown-menu {
+    display: block;
+    position: absolute !important;
+    left: 3px !important;
+    top: 96% !important;
+    width: 95px;
+    min-width: unset;
+    padding: 0;
+    border-radius: 0;
+    height: 0;
+    border: 0;
+    box-shadow: 0 1px 25px #e8e8e8;
+    overflow: hidden;
+    --bs-dropdown-link-active-bg: unset !important;
+}
+
+.dropdown-menu li {
+    height: unset;
+}
+
+.dropdown-item {
+    padding: 10px;
+    height: 40px;
+    line-height: 40px;
+    color: black !important;
+    text-align: center;
+}
+
+.height-transition {
+    height: 160px;
+    transition: height .1s;
+}
+
+.center-item {
+    width: 450px;
+    height: 610px;
+    margin: 0 auto;
+    padding: 40px;
+    box-shadow: 0 20px 50px 0 hsla(0, 0%, 64%, .1);
+}
+
+.top-nav a {
+    font-size: 22px;
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.top-nav li {
+    position: relative;
+}
+
+.top-nav-active .bottom-line {
+    position: absolute;
+    top: 35px;
+    left: 0;
+    width: 70%;
+    height: 4.5px;
+    background-color: #ff6700;
+    border-radius: 2px;
+}
+
+.my-account,
+.my-password {
+    position: relative;
+    height: 60px;
+    background-color: #f8f8f8;
+    margin-bottom: 15px;
+}
+
+.my-password i::before {
+    position: absolute;
+    bottom: 13px;
+    right: 15px;
+    color: #959595;
+    font-size: 22px;
+}
+
+input {
+    border: 0;
+    outline: none;
+    padding-left: 0;
+    font-size: 17px !important;
+    height: 100%;
+    background-color: #f8f8f8;
+}
+
+label {
+    position: absolute;
+    left: 15px;
+    top: 17px;
+    font-size: 17px;
+    color: #959595;
+}
+
+.label-transition {
+    position: unset !important;
+    font-size: 12px !important;
+    transition: position .5s;
+}
+
+.form-helper-text,
+.login-helper-text,
+.regist-helper-text,
+.tel-helper-text {
+    display: none;
+    color: red;
+    font-size: 12px;
+    padding-bottom: 15px;
+}
+
+
+input[type="checkbox"] {
+    position: absolute;
+    top: 3px;
+    width: 19px;
+    height: 19px !important;
+}
+
+.checkbox-wrapper span,
+.miui-modal-body {
+    font-size: 14px;
+    color: #00000099;
+}
+
+.checkbox-wrapper a,
+.miui-modal-body a {
+    font-size: 14px;
+    color: #000000CC;
+    text-decoration: none;
+}
+
+
+
+.login-btn,
+.regist-btn {
+    color: #fff;
+    height: 60px;
+    font-size: 18px;
+    line-height: 48px;
+    border: 0;
+    background-color: #ff6700;
+}
+
+.login-btn:hover,
+.regist-btn:hover {
+    color: #fff;
+    background-color: #ff7e29;
+}
+
+.login-btn:disabled,
+.regist-btn:disabled {
+    color: #fff;
+    background-color: #ff7e29;
+}
+
+.tool-box a {
+    font-size: 17px;
+    color: #ff6700;
+    text-decoration: none;
+}
+
+.mi-login-title {
+    font-size: 17px;
+    color: #aaa;
+}
+
+.mi-login-icon {
+    width: 46px;
+    height: 46px;
+    font-size: 46px;
+}
+
+
+.miui-modal-root {
+    top: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    background-color: rgba(0, 0, 0, .3);
+    z-index: 100;
+}
+
+.miui-modal-content {
+    position: absolute;
+    top: 355px;
+    width: 415px;
+    height: 170px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 28px 15px 28px 25px;
+}
+
+.miui-modal-close {
+    background: transparent;
+    border: 0;
+    color: #000;
+    cursor: pointer;
+    opacity: .5;
+    padding: 0;
+    text-decoration: none;
+}
+
+.miui-modal-header {
+    font-weight: bold;
+}
+
+.miui-modal-footer .miui-btn {
+    border: 0;
+    padding: 6.5px 20px;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.miui-btn-default {
+    background: rgba(0, 0, 0, .06);
+    color: rgba(0, 0, 0, .8);
+}
+
+.miui-btn-primary {
+    background: #ff6700;
+    color: #fff;
+}
+
+.regist {
+    display: none;
+}
+
+.my-country {
+    position: relative;
+    height: 60px;
+    background-color: #f8f8f8;
+    padding-left: 20px !important;
+}
+
+.my-country .label {
+    font-size: 12px;
+    color: #AAAAAA;
+}
+
+.ant-select-arrow svg {
+    position: absolute;
+    top: 17px;
+    right: 17px;
+    font-size: 20px;
+    color: #AAAAAA;
+}
+
+.pop-country {
+    left: 0;
+    top: 65px;
+    background-color: #fff;
+    width: 370px;
+    height: 0;
+    z-index: 999;
+    box-shadow: 0 4px 25px #dfdcdc;
+    overflow: hidden;
+}
+
+.pop-country input {
+    flex: 1;
+    height: 45px;
+}
+
+.pop-country input::placeholder {
+    color: #bebebe !important;
+}
+
+.mi-search-icon {
+    left: 45px;
+    top: 25px;
+}
+
+.pop-country .dropdown-menu {
+    left: 0 !important;
+    top: 80px !important;
+    height: 195px;
+    box-shadow: unset;
+    overflow: scroll;
+}
+
+.pop-country li:hover .dropdown-item {
+    color: black !important;
+}
+
+.pop-country li:hover {
+    background-color: #f5f5f5 !important;
+}
+
+.pop-country li {
+    height: 60px !important;
+}
+
+.pop-country .dropdown-item {
+    height: 60px !important;
+    line-height: 40px;
+    color: #aaa !important;
+}
+
+.pop-country .active {
+    background: #fff3e6;
+}
+
+.tel-left {
+    position: relative;
+    flex: 4;
+    cursor: not-allowed;
+    overflow: hidden;
+    /*去掉波纹超出盒子*/
+}
+
+.tel-left svg {
+    top: 20px;
+    right: 20px;
+}
+
+.tel-right {
+    position: relative;
+    flex: 7;
+}
+
+.my-tel {
+    height: 60px;
+    background-color: #f8f8f8;
+}
+
+.regist .input-box {
+    height: 100%;
+}
+
+.tel-right label {
+    position: absolute;
+    left: 15px;
+    top: 16px;
+    font-size: 17px;
+    color: #00000066;
+}
+
+.my-identify-code {
+    height: 60px;
+    background-color: #f8f8f8;
+}
+
+.my-identify-code p {
+    position: absolute;
+    right: 0;
+    top: 21px;
+    width: 28%;
+    font-size: 14px;
+    color: #ff7e29;
+}
+
+.my-identify-code label {
+    position: absolute;
+    left: 20px;
+    top: 18px;
+    font-size: 17px;
+    color: #00000066;
+}
+
+.ripple {
+    position: absolute;
+    background: #c5c4c4;
+    /*波纹color*/
+    border-radius: 50%;
+    /*圆形波纹*/
+    pointer-events: none;
+    /* 防止波纹元素影响鼠标事件 */
+    animation: rippleAnimation 0.6s ease-out forwards;
+}
+
+@keyframes rippleAnimation {
+    from {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 0.5;
+    }
+
+    to {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+    }
+}
+
+@media (max-width:1710px) {
+    .left-item {
+        width: 400px;
+    }
+
+    .right-nav {
+        top: 0;
+    }
+
+}
+
+@media (max-width:1200px) {
+    .left-item {
+        width: 200px;
+    }
+
+
+}
+
+@media (max-width:1000px) {
+    .left-item {
+        width: 0;
+    }
+
+}
+
+@media (max-width:561px) {
+    .right-nav {
+        top: 40px;
+    }
+}
