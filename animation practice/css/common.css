@@ -137,7 +137,6 @@ ul {
     color: #fff;
     font-size: 14px;
     background-color: rgb(50 48 48 / 80%);
-    backface-visibility: hidden;
 }
 
 .flip-content {
@@ -154,11 +153,9 @@ ul {
     justify-content: center;
     border-radius: 10px;
     transform: rotateY(180deg);
-    /* 初始时背面朝上 */
-    backface-visibility: hidden;
     /* 隐藏背面 */
-    transition: transform 1s;
-    /* 添加过渡效果 */
+    opacity: 0;
+    transition: transform 1s,opacity 1s;
 }
 
 .ramdon-recom li:hover {
@@ -167,11 +164,8 @@ ul {
 
 .ramdon-recom li:hover .flip-content {
     transform: rotateY(180deg);
-    /* 鼠标悬停时显示背面内容 */
-    backface-visibility: visible;
+    opacity: 1;
 }
-
-
 
 .index {
     position: absolute;
@@ -480,8 +474,6 @@ ul {
 
     .center-item .right-item {
         width: 250px;
-        /* border: 1.5px solid #eee; */
-
     }
 
     .center-item .left-ul>li {
@@ -603,7 +595,6 @@ ul {
 }
 
 @media (max-width:770px) {
-    @media (max-width:770px) {
 
         .banner-top img,
         .banner-top {
@@ -623,7 +614,6 @@ ul {
             text-overflow: ellipsis;
         }
 
-    }
 }
 
 @media (max-width:680px) {
@@ -632,8 +622,6 @@ ul {
         font-size: 35px !important;
         line-height: 50px;
     }
-
-
 
     .center-item .text .title {
         margin: 20px;
@@ -653,14 +641,9 @@ ul {
         line-height: 30px !important;
     }
 
-
-
     .font-intro h2 {
         line-height: 35px;
     }
 
 }
 
-/* body {
-    min-width: 1000px;
-} */
