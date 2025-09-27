@@ -1,3 +1,12 @@
+.text .title {
+    padding: 0 !important;
+    margin: 35px 0;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+}
+
 .banner-bottom .font-intro {
     animation: fadeInUp 1s ease forwards;
     /* 延迟1秒开始动画 */
@@ -45,9 +54,10 @@
     .banner-bottom li {
         width: 600px;
     }
-.banner-bottom p {
-    line-height: 30px;
-}
+
+    .banner-bottom p {
+        line-height: 30px;
+    }
 }
 
 @media (max-width:1400px) {
@@ -71,13 +81,8 @@
 }
 
 @media (max-width: 680px) {
-    .center-item .text .title {
-        font-size: 30px !important;
-        margin: 20px 0 10px;
-        line-height: 40px;
-    }
 
-.banner-bottom p {
-    line-height: 25px;
-}
+    .banner-bottom p {
+        line-height: 25px;
+    }
 }

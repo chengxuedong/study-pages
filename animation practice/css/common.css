@@ -27,23 +27,11 @@ ul {
     padding: 0;
 }
 
-header .right-item {
-    top: 10px;
-    right: 14px;
+.under_border {
+    color: rgb(181 203 102 / 91%) !important;
+    padding: 10px 0;
+    border-bottom: 2px solid rgba(151, 191, 32, 0.829) !important;
 }
-
-.search-icon svg {
-    width: 20px;
-    color: #687279;
-}
-
-header button {
-    color: #687279;
-    border-radius: 5px;
-    border: 1.5px solid black;
-    background-color: #fff;
-}
-
 
 .nav {
     padding: 10px 0;
@@ -119,13 +107,14 @@ header button {
 }
 
 .ramdon-recom ul {
+    width: 300px !important;
     list-style: none;
     padding: 0;
 }
 
 .ramdon-recom li {
     position: relative;
-    width: 90%;
+    width: 100%;
     border-radius: 10px;
     overflow: hidden;
     margin: 0 auto 15px;
@@ -138,8 +127,6 @@ header button {
 .ramdon-recom img {
     width: 100%;
     height: 140px;
-    transition: transform 1s;
-    /* 添加过渡效果 */
 }
 
 .ramdon-recom p {
@@ -150,8 +137,7 @@ header button {
     color: #fff;
     font-size: 14px;
     background-color: rgb(50 48 48 / 80%);
-    transition: transform 1s;
-    /* 添加过渡效果 */
+    backface-visibility: hidden;
 }
 
 .flip-content {
@@ -175,19 +161,14 @@ header button {
     /* 添加过渡效果 */
 }
 
-.ramdon-recom li:hover img {
+.ramdon-recom li:hover {
     transform: rotateY(180deg);
-    /* 鼠标悬停时翻转 */
-}
-
-.ramdon-recom li:hover p {
-    transform: rotateY(180deg);
-    /* 鼠标悬停时翻转 */
 }
 
 .ramdon-recom li:hover .flip-content {
-    transform: rotateY(0deg);
+    transform: rotateY(180deg);
     /* 鼠标悬停时显示背面内容 */
+    backface-visibility: visible;
 }
 
 
@@ -195,6 +176,7 @@ header button {
 .index {
     position: absolute;
     left: 0;
+    top: 20px;
     width: 30px;
     height: 25px;
     color: #fff;
@@ -338,8 +320,6 @@ header button {
 .text.left-box {
     padding-left: 30px;
 }
-
-
 
 .text p {
     margin: 0;
@@ -529,6 +509,7 @@ header button {
     .center-item .right-item {
         width: 100%;
         display: flex;
+        flex-wrap: wrap;
         justify-content: space-around;
     }
 

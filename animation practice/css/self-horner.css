@@ -76,11 +76,9 @@
 }
 
 @media (max-width:997px) {
-
     .banner-bottom li {
         width: 100%;
     }
-
 }
 
 .left-li:nth-child(even) {

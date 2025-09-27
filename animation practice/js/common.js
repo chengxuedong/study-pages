@@ -90,12 +90,5 @@ window.addEventListener("resize", () => {
 document.addEventListener('DOMContentLoaded', function () {
     fixFunction(right_box);
 });
-// right_box.style.top = right_box.getBoundingClientRect().top + scrollPosition + "px";
-// right_box.style.left = right_box.getBoundingClientRect().left + scrollPosition + "px";
-// else if (isLeaving) {
-//     // 当滚动过 .center-item 时，触发动画离开
-//     element.classList.add('hide');
-//     element.classList.remove('show');
-// }
 
 
