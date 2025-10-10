@@ -50,8 +50,6 @@
     .banner-bottom li {
         width: 600px;
     }
-
-
 }
 
 @media (max-width:1400px) {
@@ -63,8 +61,6 @@
     .banner-bottom .fir {
         margin-right: 30px;
     }
-
-
 }
 
 @media (max-width:680px) {
@@ -72,7 +68,6 @@
     .center-item .text .title {
         margin-top: 120px !important;
     }
-
 }
 
 @media (max-width:997px) {
