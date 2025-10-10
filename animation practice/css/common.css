@@ -155,7 +155,7 @@ ul {
     transform: rotateY(180deg);
     /* 隐藏背面 */
     opacity: 0;
-    transition: transform 1s,opacity 1s;
+    transition: transform 1s, opacity 1s;
 }
 
 .ramdon-recom li:hover {
@@ -593,23 +593,23 @@ ul {
 
 @media (max-width:770px) {
 
-        .banner-top img,
-        .banner-top {
-            height: 280px;
-        }
+    .banner-top img,
+    .banner-top {
+        height: 280px;
+    }
 
-        .banner-top .font-intro {
-            top: 80px;
-        }
+    .banner-top .font-intro {
+        top: 80px;
+    }
 
-        .banner-top .font-intro p {
-            display: -webkit-box;
-            line-clamp: 2;
-            -webkit-line-clamp: 2;
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
+    .banner-top .font-intro p {
+        display: -webkit-box;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
 
 }
 
@@ -643,4 +643,3 @@ ul {
     }
 
 }
-

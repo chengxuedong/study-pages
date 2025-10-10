@@ -13,8 +13,8 @@ function scrollLoad() {
         // 当前盒子距离顶部的Top
         const boxTop = box.getBoundingClientRect().top
 
-        // 触发的条件 , 整体高度的 80%
-        const triggerBottom = window.innerHeight * 0.8
+        // 触发的条件 , 整体高度的 70%
+        const triggerBottom = window.innerHeight * 0.7
 
         if (boxTop <= triggerBottom) {
             box.classList.add('show')

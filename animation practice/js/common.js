@@ -7,6 +7,18 @@ document.addEventListener('scroll', () => {
 var center_box = document.querySelector(".center-item");
 var left_box = center_box.querySelector('.left-item');
 var right_box = center_box.querySelector('.right-item');
+// 节流确保一段时间内只执行一次,减少滚动事件触发频率
+function throttle(func, limit) {
+    let lastExec = 0;
+    return function (...args) {
+        const now = Date.now();
+        if (now - lastExec >= limit) {
+            lastExec = now;
+            func.apply(this, args);
+        }
+    };
+}
+
 // 统一计算fixedLeft的函数
 function calculateFixedLeft() {
     var leftBoxRect = left_box.getBoundingClientRect();
@@ -19,17 +31,21 @@ function updateRightBoxPosition() {
     right_box.style.left = fixedLeft + 'px';
 }
 
-function handleScroll() {
+// 使用节流优化滚动处理函数，100ms执行一次
+const throttledHandleScroll = throttle(function () {
+    
     // 显示/隐藏返回顶部按钮
     goBack.style.display = window.scrollY >= window.innerHeight ? "block" : "none";
     // 触发 left_box 和 right_box 动画
     animatione(left_box);
-    if(right_box)
-    animatione(right_box);
-    // 更新 right_box 位置
-    updateRightBoxPosition();
-}
-document.addEventListener('scroll', handleScroll);
+    if (right_box) {
+        animatione(right_box);
+        // 更新 right_box 位置
+        updateRightBoxPosition();
+    }
+}, 100); // 100ms的间隔，平衡性能和响应性
+
+document.addEventListener('scroll', throttledHandleScroll);
 // 修改 animatione 函数，添加动画结束后更新位置的逻辑
 function animatione(element) {
     var bannerTop = element.offsetTop;
@@ -91,6 +107,7 @@ window.addEventListener("resize", () => {
     }
 });
 
+if(right_box)
 document.addEventListener('DOMContentLoaded', function () {
     fixFunction(right_box);
 });
