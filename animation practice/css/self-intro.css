@@ -21,7 +21,7 @@
      padding: 0;
  }
 
-
+/*成长与教育背景部分card*/
  .card {
      /* flex布局下元素不按比例缩放 */
      flex-shrink: 0;
@@ -36,11 +36,8 @@
      display: flex;
      justify-content: flex-start;
      align-items: center;
-     /* flex 子元素 纵向排列 */
      flex-direction: column;
-     /* 增加个阴影 */
      box-shadow: 0 0 30px #8d8787;
-     /* 同意给字体价格颜色 */
      color: var(--font_color);
      padding-bottom: 30px;
      margin: 0 auto 20px;
